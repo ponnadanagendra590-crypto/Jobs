@@ -1,0 +1,11 @@
+body {
+    background-color: cyan;
+    border: solid;
+    border-width: 5px;
+    border-height: 200px;
+    color: red;
+}
+
+h1 {
+    color: blue;
+}
